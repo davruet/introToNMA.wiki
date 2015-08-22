@@ -15,7 +15,7 @@ The goal of this list is to provide a pragmatic learning guide for new media art
 * [Simulation](simulation)
 * [Hacking](hacking)
 * [Pixel](pixel)
-* [Blink](blink)
+* [Blinker](blinker)
 * [Mapping](mapping)
 * [Multiples](multiples)
 * [Virus](virus) - Project has a built-in replication mechanism, one that requires an external host
