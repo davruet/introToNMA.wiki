@@ -1,6 +1,8 @@
-The following devices (materials? processes?) have been frequently used in various new media art practices. Many of them have roots stretching back to older art-historical ideas, with a heavy presence of 1960s conceptualism.
+Literature has well-known "[devices](http://literary-devices.com/)." These are often-used patterns that are distinctive enough to be named. They provide a means to describe the structure of writing, helping learners to both understand existing literature and write their own.
 
-The goal of this list is to provide a pragmatic learning guide for new media artists who are looking for tools, inspiration, and art-historical and theoretical context for their ideas.
+The following devices have been frequently used in various new media art practices. Many of them have roots stretching back to older art-historical ideas, with a heavy presence of 1960s conceptualism.
+
+The goal of this list is to provide a pragmatic learning guide for new media artists who are looking for tools, inspiration, and art-historical / theoretical context for their ideas.
 
 * [Circuit](circuit) - Cycle, Charge, Power, Potential
 * [Input](input): authorship, data, randomness
