@@ -22,4 +22,4 @@ The goal of this list is to provide a pragmatic learning guide for new media art
 * [Decay](decay)
 * [Maintenance](maintenance)
 * [Transduction](transduction)
-* [Public Control](publiccontrol)
+* [Public Control / Public Contribution](publiccontrol)
