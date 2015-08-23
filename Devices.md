@@ -23,4 +23,4 @@ The goal of this list is to provide a pragmatic learning guide for new media art
 * [Maintenance](maintenance)
 * [Transduction](transduction)
 * [Explicit Interface](explicitinterface)
-* [Public Control](publiccontrol)
+* [Audience Control](audiencecontrol)
