@@ -4,6 +4,10 @@ Problematic: tech systems people are familiar with are often designed to take aw
 
 For a more in-depth discussion, see: http://www.mnartists.org/article/art-attention-economy
 
+and:
+
+http://www.egs.edu/faculty/lev-manovich/articles/on-totalitarian-interactivity/
+
 Also:http://www.damninteresting.com/nineteen-seventy-three/
 
 Carolee Schneeman with E.A.T, Snows, 1967
