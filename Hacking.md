@@ -1,6 +1,5 @@
-Bureau of Inverse Technologies (http://www.bureauit.org/decade/index.html)
+[Bureau of Inverse Technologies](http://www.bureauit.org/decade/index.html)
 * bitcab:
 http://bureauit.org/decade/projects.html#bitcab
 
-(more)
-
+[Cory Arcangel](http://www.coryarcangel.com/)  
