@@ -1,0 +1,1 @@
+An [Input](input) is filtered or otherwise transformed in real time. 
