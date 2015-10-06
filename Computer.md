@@ -1,0 +1,1 @@
+A Computer is an entity that makes use of a set of rules to do something. It may use [Input](input), and typically outputs some result of its computation.
