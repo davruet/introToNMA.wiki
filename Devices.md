@@ -28,3 +28,4 @@ The goal of this list is to provide a pragmatic learning guide for new media art
 * [Transduction](transduction)
 * [Interactivity](Interactivity)
 * [Augmented Architecture](Augmented Architecture)
+* [Interface](Interface)
